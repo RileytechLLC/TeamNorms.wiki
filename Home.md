@@ -1,0 +1,1 @@
+Welcome to the TeamNorms wiki!  Here I hope to keep examples and more clarification around the team norms described in the main site.
