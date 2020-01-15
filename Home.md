@@ -1,1 +1,1 @@
-Welcome to the TeamNorms wiki!  Here I hope to keep examples and more clarification around the team norms described in the main site.
+Welcome to the TeamNorms wiki!  Here I hope to keep examples and more clarification around the team norms described in the main site. Also it's pretty clear this is expanding into a set of good things for a dev team, outside of team norms. More to come on that!
